@@ -1,1 +1,2 @@
 Autor: Dawid
+Kurs: DevOps
